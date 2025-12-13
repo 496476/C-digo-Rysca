@@ -1,0 +1,5 @@
+# ripv2_routing_table.txt
+#
+#SubnetAddr     SubnetMask          NextHop     Iface    Metric    Timeout
+10.0.3.0        255.255.255.0       10.0.1.1    eth0     1         5000
+10.0.0.0        255.255.255.252     10.0.1.1    eth0     10        180000

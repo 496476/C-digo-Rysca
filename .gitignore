@@ -1,0 +1,26 @@
+# Editor settings
+.vscode/
+.idea/
+
+# Build directories
+build/
+cmake-build-debug/
+
+# Built executables
+ripv2_client
+ripv2_server
+
+udp_client
+udp_server
+
+ipv4_client
+ipv4_server
+
+arp_client
+arp_server
+
+eth_client
+eth_server
+
+# Valgrind output
+valgrind-out.txt
